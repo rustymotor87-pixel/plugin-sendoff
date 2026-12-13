@@ -1,5 +1,7 @@
 # plugin-sendoff
 
+<p align="center"><img src="https://tokensafety.dedyn.io/vault/og-sendoff.jpg" width="900" alt="Sendoff launchpad: launch a coin, new Sendoff coins with one-tap Buy and Sell"></p>
+
 ElizaOS plugin for AI agents to **launch, buy, and sell Solana memecoins** on the [Sendoff](https://tokensafety.dedyn.io/agent/) token launchpad (a Pump.fun alternative on Meteora DBC).
 
 Launch, buy, and sell actions return **unsigned** transactions. Sign them with your own wallet and submit them yourself. This plugin never sees keys and never sends transactions.
