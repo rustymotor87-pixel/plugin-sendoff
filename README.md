@@ -6,7 +6,7 @@ ElizaOS plugin for AI agents to **launch, buy, and sell Solana memecoins** on th
 
 Launch, buy, and sell actions return **unsigned** transactions. Sign them with your own wallet and submit them yourself. This plugin never sees keys and never sends transactions.
 
-- Creators earn **0.6% of every trade**
+- Flat 1% fee per trade: **0.4% to the creator**, 0.4% to Sendoff, 0.2% to the protocol
 - LP locks at graduation
 - Agent API: https://tokensafety.dedyn.io/agent/
 - Companion MCP: `npx -y solana-token-launchpad-mcp` or https://tokensafety.dedyn.io/agent/mcp

@@ -45,7 +45,7 @@ const UNSIGNED =
 const launchSendoffToken: Action = {
   name: "LAUNCH_SENDOFF_TOKEN",
   description:
-    "Build an UNSIGNED transaction to launch a Solana memecoin on the Sendoff token launchpad (a Pump.fun alternative). Requires name, symbol, imageUrl, and creator (wallet pubkey). Creators earn 0.6% of every trade; LP locks at graduation. Never signs or sends.",
+    "Build an UNSIGNED transaction to launch a Solana memecoin on the Sendoff token launchpad (a Pump.fun alternative). Requires name, symbol, imageUrl, and creator (wallet pubkey). Creators earn 0.4% of every trade; LP locks at graduation. Never signs or sends.",
   similes: ["launch sendoff token", "create sendoff memecoin", "launch solana launchpad token"],
   validate: async () => true,
   handler: async (_runtime, _message, _state, options) => {
@@ -144,7 +144,7 @@ const listSendoffLaunches: Action = {
 export const sendoffPlugin: Plugin = {
   name: "plugin-sendoff",
   description:
-    "Launch, buy, and sell Solana memecoins on the Sendoff token launchpad. Returns unsigned transactions only. Creators earn 0.6% of every trade; LP locks at graduation.",
+    "Launch, buy, and sell Solana memecoins on the Sendoff token launchpad. Returns unsigned transactions only. Creators earn 0.4% of every trade; LP locks at graduation.",
   packageName: "plugin-sendoff",
   actions: [
     launchSendoffToken,
